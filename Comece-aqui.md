@@ -1,0 +1,22 @@
+## Tópicos indispensáveis para minha wiki sobre Testes Unitários
+
+- [ ] O que são testes unitários?
+- [ ] Diferença entre teste unitário, teste de integração e teste de sistema
+- [ ] Vantagens dos testes unitários
+- [ ] Princípios de isolamento (mock, stub, fake)
+- [ ] Estrutura de um teste unitário (Arrange, Act, Assert)
+- [ ] Boas práticas na escrita de testes
+- [ ] Nomenclatura de métodos de teste
+- [ ] Cobertura de testes: o que é e como medir
+- [ ] Testes determinísticos vs. não determinísticos
+- [ ] Como lidar com dependências externas (banco, arquivos, APIs)
+- [ ] Ferramentas populares (JUnit, Mockito, AssertJ)
+- [ ] Como rodar testes automaticamente (CI/CD)
+- [ ] Como identificar o que deve ser testado
+- [ ] Exemplos de testes para métodos com e sem dependências
+- [ ] Como testar exceções e cenários de erro
+- [ ] Refatoração segura com testes unitários
+- [ ] Limitações dos testes unitários
+- [ ] Como interpretar falhas em testes
+- [ ] Manutenção e atualização dos testes
+- [ ] Documentação e comentários em testes

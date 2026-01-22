@@ -1,6 +1,3 @@
-
-## Construtor da classe ExemploService: explicação
-
 ### 1. Construtor da Classe
 
 No Java, quando você faz:
